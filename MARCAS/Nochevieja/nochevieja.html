@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <title>Fiesta Nochevieja - La Bóveda</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Montserrat', sans-serif; background-color: #0b0b0d; }
+    h1, h2, h3, .navbar-brand { font-family: 'Cinzel', serif; }
+    .dorado { color: #d4af37 !important; }
+    .btn-dorado { background-color: #d4af37; color: #000; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top border-bottom border-secondary">
+    <div class="container">
+      <a class="navbar-brand dorado fs-4" href="index.html">LA BÓVEDA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="garito.html">El Garito</a></li>
+          <li class="nav-item"><a class="nav-link" href="carta.html">Carta</a></li>
+          <li class="nav-item"><a class="nav-link active dorado" href="nochevieja.html">Nochevieja</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-dorado ms-lg-2 px-3" href="entradas.html">Entradas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1 class="dorado text-center mb-4">Programa de Nochevieja</h1>
+
+    <!-- Tabla con los horarios de la fiesta -->
+    <div class="table-responsive mb-5">
+      <table class="table table-dark table-bordered">
+        <thead class="table-secondary text-dark">
+          <tr>
+            <th>Hora</th>
+            <th>Qué pasa</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>23:30h</td><td>Entran los pases con campanadas: damos uvas, cava y bolsa de cotillón.</td></tr>
+          <tr><td>00:00h</td><td>Campanadas en pantalla y brindis todos juntos.</td></tr>
+          <tr><td>00:15h</td><td>Abre la entrada general y empieza la barra libre con el DJ.</td></tr>
+          <tr><td>02:30h</td><td>Hora loca con confeti y luces.</td></tr>
+          <tr><td>04:30h</td><td>Recena de churros con chocolate y bocaditos.</td></tr>
+          <tr><td>07:30h</td><td>Cierre del local.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="dorado text-center mb-4">Precios y ofertas</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card bg-dark border-secondary h-100 p-4 text-center">
+          <h3>General</h3>
+          <p class="display-6 dorado">55€</p>
+          <p class="text-secondary">Desde las 00:15h. Barra libre, cotillón y recena.</p>
+          <a href="entradas.html" class="btn btn-outline-light mt-auto">Elegir</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card bg-dark border-warning h-100 p-4 text-center">
+          <h3>Campanadas + Fiesta</h3>
+          <p class="display-6 dorado">70€</p>
+          <p class="text-secondary">Desde las 23:30h con uvas, cava, cotillón, guardarropa y barra libre.</p>
+          <a href="entradas.html" class="btn btn-dorado mt-auto">Elegir</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card bg-dark border-secondary h-100 p-4 text-center">
+          <h3>Mesa VIP (5 pers.)</h3>
+          <p class="display-6 dorado">350€</p>
+          <p class="text-secondary">Mesa reservada, 2 botellas, 1 champagne, uvas y cotillón.</p>
+          <a href="entradas.html" class="btn btn-outline-light mt-auto">Reservar mesa</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-black text-center text-secondary py-4 border-top border-secondary mt-5">
+    <p class="mb-1 dorado">LA BÓVEDA</p>
+    <small>Calle del Secreto, 14 · Jueves a Domingo</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
